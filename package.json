@@ -1,0 +1,1 @@
+{"description":"Lantern Lagoon Kart, a sunset kart racer with an 8 kart grid, item crates, drift boosts and 3 laps around a lagoon circuit.","license":"MIT","name":"lantern-lagoon-kart","private":true,"type":"module","scripts":{"dossier":"node main.ts","start":"node serve.ts"},"version":"1.0.0"}
